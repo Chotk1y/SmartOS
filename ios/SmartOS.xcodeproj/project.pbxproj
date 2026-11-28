@@ -1,0 +1,414 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* SmartOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* SmartOSApp.swift */; };
+		A10000000000000000000002 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* Theme.swift */; };
+		A10000000000000000000003 /* BLEProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* BLEProtocol.swift */; };
+		A10000000000000000000004 /* SmartOSBluetooth.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* SmartOSBluetooth.swift */; };
+		A10000000000000000000005 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* Models.swift */; };
+		A10000000000000000000006 /* MusicPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* MusicPlayer.swift */; };
+		A10000000000000000000007 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007 /* RootView.swift */; };
+		A10000000000000000000008 /* ConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000008 /* ConnectView.swift */; };
+		A10000000000000000000009 /* ControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000009 /* ControlView.swift */; };
+		A1000000000000000000000A /* MessagesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000A /* MessagesView.swift */; };
+		A1000000000000000000000B /* MusicView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000B /* MusicView.swift */; };
+		A1000000000000000000000C /* PhoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000C /* PhoneView.swift */; };
+		A1000000000000000000000D /* WiFiProvisionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000D /* WiFiProvisionView.swift */; };
+		A1000000000000000000000E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000E /* SettingsView.swift */; };
+		A1000000000000000000000F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000F /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C10000000000000000000001 /* SmartOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmartOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000001 /* SmartOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartOSApp.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		B10000000000000000000003 /* BLEProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BLEProtocol.swift; sourceTree = "<group>"; };
+		B10000000000000000000004 /* SmartOSBluetooth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartOSBluetooth.swift; sourceTree = "<group>"; };
+		B10000000000000000000005 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		B10000000000000000000006 /* MusicPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicPlayer.swift; sourceTree = "<group>"; };
+		B10000000000000000000007 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		B10000000000000000000008 /* ConnectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectView.swift; sourceTree = "<group>"; };
+		B10000000000000000000009 /* ControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlView.swift; sourceTree = "<group>"; };
+		B1000000000000000000000A /* MessagesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagesView.swift; sourceTree = "<group>"; };
+		B1000000000000000000000B /* MusicView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicView.swift; sourceTree = "<group>"; };
+		B1000000000000000000000C /* PhoneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneView.swift; sourceTree = "<group>"; };
+		B1000000000000000000000D /* WiFiProvisionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiProvisionView.swift; sourceTree = "<group>"; };
+		B1000000000000000000000E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B1000000000000000000000F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10000000000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D10000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				E10000000000000000000002 /* SmartOS */,
+				E10000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E10000000000000000000002 /* SmartOS */ = {
+			isa = PBXGroup;
+			children = (
+				E10000000000000000000004 /* App */,
+				E10000000000000000000005 /* Design */,
+				E10000000000000000000006 /* Core */,
+				E10000000000000000000007 /* Features */,
+				B1000000000000000000000F /* Assets.xcassets */,
+				B10000000000000000000010 /* Info.plist */,
+			);
+			path = SmartOS;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C10000000000000000000001 /* SmartOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000004 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* SmartOSApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000005 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000002 /* Theme.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000006 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				E10000000000000000000008 /* BLE */,
+				E10000000000000000000009 /* Music */,
+				E1000000000000000000000A /* Models */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000007 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				E1000000000000000000000B /* Root */,
+				E1000000000000000000000C /* Connect */,
+				E1000000000000000000000D /* Control */,
+				E1000000000000000000000E /* Messages */,
+				E1000000000000000000000F /* Music */,
+				E10000000000000000000010 /* Phone */,
+				E10000000000000000000011 /* WiFi */,
+				E10000000000000000000012 /* Settings */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000008 /* BLE */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000003 /* BLEProtocol.swift */,
+				B10000000000000000000004 /* SmartOSBluetooth.swift */,
+			);
+			path = BLE;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000009 /* Music */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000006 /* MusicPlayer.swift */,
+			);
+			path = Music;
+			sourceTree = "<group>";
+		};
+		E1000000000000000000000A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000005 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E1000000000000000000000B /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000007 /* RootView.swift */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+		E1000000000000000000000C /* Connect */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000008 /* ConnectView.swift */,
+			);
+			path = Connect;
+			sourceTree = "<group>";
+		};
+		E1000000000000000000000D /* Control */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000009 /* ControlView.swift */,
+			);
+			path = Control;
+			sourceTree = "<group>";
+		};
+		E1000000000000000000000E /* Messages */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000000A /* MessagesView.swift */,
+			);
+			path = Messages;
+			sourceTree = "<group>";
+		};
+		E1000000000000000000000F /* Music */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000000B /* MusicView.swift */,
+			);
+			path = Music;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000010 /* Phone */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000000C /* PhoneView.swift */,
+			);
+			path = Phone;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000011 /* WiFi */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000000D /* WiFiProvisionView.swift */,
+			);
+			path = WiFi;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000012 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000000E /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F10000000000000000000001 /* SmartOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F10000000000000000000004 /* Build configuration list for PBXNativeTarget "SmartOS" */;
+			buildPhases = (
+				F10000000000000000000002 /* Sources */,
+				D10000000000000000000001 /* Frameworks */,
+				F10000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SmartOS;
+			productName = SmartOS;
+			productReference = C10000000000000000000001 /* SmartOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F10000000000000000000005 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					F10000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = F10000000000000000000006 /* Build configuration list for PBXProject "SmartOS" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E10000000000000000000001;
+			productRefGroup = E10000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F10000000000000000000001 /* SmartOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F10000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000000F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F10000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* SmartOSApp.swift in Sources */,
+				A10000000000000000000002 /* Theme.swift in Sources */,
+				A10000000000000000000003 /* BLEProtocol.swift in Sources */,
+				A10000000000000000000004 /* SmartOSBluetooth.swift in Sources */,
+				A10000000000000000000005 /* Models.swift in Sources */,
+				A10000000000000000000006 /* MusicPlayer.swift in Sources */,
+				A10000000000000000000007 /* RootView.swift in Sources */,
+				A10000000000000000000008 /* ConnectView.swift in Sources */,
+				A10000000000000000000009 /* ControlView.swift in Sources */,
+				A1000000000000000000000A /* MessagesView.swift in Sources */,
+				A1000000000000000000000B /* MusicView.swift in Sources */,
+				A1000000000000000000000C /* PhoneView.swift in Sources */,
+				A1000000000000000000000D /* WiFiProvisionView.swift in Sources */,
+				A1000000000000000000000E /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F10000000000000000000007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_DYNAMIC_NO_PIC = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F10000000000000000000008 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F10000000000000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SmartOS/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.smartos.cyd;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F1000000000000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SmartOS/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.smartos.cyd;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F10000000000000000000006 /* Build configuration list for PBXProject "SmartOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F10000000000000000000007 /* Debug */,
+				F10000000000000000000008 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F10000000000000000000004 /* Build configuration list for PBXNativeTarget "SmartOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F10000000000000000000009 /* Debug */,
+				F1000000000000000000000A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F10000000000000000000005 /* Project object */;
+}
